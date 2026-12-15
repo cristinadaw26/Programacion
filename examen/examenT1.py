@@ -38,7 +38,7 @@ def son_anagramas(palabra1: str, palabra2: str) -> bool:
 def es_triangular_superior(matriz:list[list[int]]) -> bool:
     i = 0			# Cuenta las filas
     while i < len(matriz):
-        j = o		# Cuenta las columnas
+        j = 0		# Cuenta las columnas
         while j < len(matriz[i]):
             if i == j:
                 break
