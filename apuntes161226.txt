@@ -1,0 +1,10 @@
+reduce (función, secuencia[, initial]) -> Any
+para usar la función reduce(), primero tenemos que importarla del módulo functools:
+	from functools import reduce
+-> anteriormente a la función math() también lo tuvimos que importar.
+
+En vez de usar lambda, podemos usar las funciones add y mul que se encuentran en el módulo operator
+y actúan respectivamente como + y *.
+
+
+
