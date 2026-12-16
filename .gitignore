@@ -51,6 +51,7 @@ coverage.xml
 *.lcov
 .hypothesis/
 .pytest_cache/
+pro2627/
 cover/
 
 # Translations
